@@ -1,0 +1,131 @@
+# =============================================================================
+# Build-it Resume & Portfolio Builder - Git Ignore File
+# =============================================================================
+
+# Environment and Configuration Files
+.env
+.env.local
+.env.*.local
+config/local.php
+*.local.php
+
+# IDE and Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# Dependency Directories
+vendor/
+node_modules/
+bower_components/
+
+# Composer Files
+composer.phar
+composer.lock
+
+# User Generated Content
+uploads/*
+!uploads/.gitkeep
+generated_resumes/*
+!generated_resumes/.gitkeep
+generated_portfolios/*
+!generated_portfolios/.gitkeep
+
+# Log Files
+logs/*
+!logs/.gitkeep
+*.log
+error_log
+php_errors.log
+
+# Temporary Files
+tmp/
+temp/
+*.tmp
+*.temp
+*.cache
+
+# Backup Files
+*.bak
+*.backup
+*.sql.gz
+*.sql.zip
+database/backups/*
+
+# OS Generated Files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# PHP Storm
+.idea/
+*.iml
+*.iws
+
+# VS Code
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# NetBeans
+nbproject/private/
+nbbuild/
+dist/
+nbdist/
+.nb-gradle/
+
+# Eclipse
+.settings/
+.project
+.classpath
+
+# Package Files
+*.zip
+*.tar.gz
+*.rar
+*.7z
+
+# Test Coverage
+coverage/
+*.coverage
+.phpunit.result.cache
+
+# Build Files
+build/
+dist/
+
+# Session Files
+sessions/
+tmp/sessions/
+
+# Sensitive Information
+*.key
+*.pem
+*.cert
+credentials.json
+secrets.json
+
+# Database
+*.sqlite
+*.sqlite3
+*.db
+
+# Other
+.htpasswd
+error_log
+.user.ini

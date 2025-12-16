@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Build-it — Resume & Portfolio Generator</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/landing.css">
+</head>
+<body>
+  <script>
+    // If the user opened the file directly (file://) redirect to the local dev server
+    // so PHP pages are executed by Apache. Adjust the `SERVER_ROOT` if your XAMPP uses
+    // a different virtual directory or port.
+    (function(){
+      try {
+        if (window.location.protocol === 'file:') {
+          // compute filename (e.g. index.html)
+          var filename = (window.location.pathname || '').split('/').pop() || 'index.html';
+          // Default server root for this project (change if needed)
+          var SERVER_ROOT = 'http://localhost/resume_builder/resume_builder/';
+          // Redirect to the same filename under the local server
+          var dest = SERVER_ROOT + filename;
+          window.location.replace(dest);
+        }
+      } catch (e) {
+        // ignore
+      }
+    })();
+  </script>
+  <main class="hero">
+    <div class="hero-bg">
+      <span class="blob b1"></span>
+      <span class="blob b2"></span>
+      <span class="blob b3"></span>
+      <span class="blob b4"></span>
+    </div>
+
+    <div class="container">
+      <header class="nav">
+        <div class="logo">
+          <span class="robot" aria-hidden="true">
+            <svg width="36" height="36" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+              <rect x="3" y="5" width="18" height="14" rx="3" fill="url(#rgrad)" />
+              <circle cx="8.5" cy="11" r="1.6" fill="#fff" opacity="0.95" />
+              <circle cx="15.5" cy="11" r="1.6" fill="#fff" opacity="0.95" />
+              <rect x="8" y="15" width="8" height="1.5" rx="0.6" fill="#ffffff" opacity="0.8" />
+              <defs>
+                <linearGradient id="rgrad" x1="0" x2="1">
+                  <stop offset="0" stop-color="#7c3aed" />
+                  <stop offset="1" stop-color="#06b6d4" />
+                </linearGradient>
+              </defs>
+            </svg>
+          </span>
+          <span class="brand-text">Build-it</span>
+        </div>
+        <nav class="nav-actions">
+          <a class="btn btn-outline" href="auth/register.php">Register</a>
+            <a class="btn btn-ghost" href="dashboard/auth/login.php">Login</a>
+        </nav>
+      </header>
+
+      <section class="hero-inner">
+        <div class="hero-copy fade-up delay-1">
+          <h1 class="headline">Build your Resume. Launch your Portfolio.</h1>
+          <p class="sub">Create a stunning resume and instantly turn it into a personal portfolio website. AI-assisted parsing, beautiful themes, and one-click publishing.</p>
+
+          <div class="cta">
+            <a class="btn btn-primary" href="auth/register.php">Get Started — It's Free</a>
+            <a class="btn btn-secondary" href="dashboard/dashboard.php">Go to Dashboard</a>
+          </div>
+        </div>
+
+        <div class="hero-visual fade-up delay-2" aria-hidden="true">
+          <!-- Placeholder illustration (SVG) -->
+          <svg class="illustration" viewBox="0 0 640 480" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Illustration: resume to portfolio">
+            <defs>
+              <linearGradient id="g1" x1="0" x2="1">
+                <stop offset="0" stop-color="#7c3aed" />
+                <stop offset="1" stop-color="#06b6d4" />
+              </linearGradient>
+            </defs>
+            <rect x="20" y="40" width="260" height="360" rx="14" fill="#fff" stroke="#e6eef8" />
+            <rect x="320" y="40" width="300" height="360" rx="14" fill="#fff" stroke="#e6eef8" />
+            <!-- resume card -->
+            <g transform="translate(40,72)">
+              <rect width="220" height="40" rx="6" fill="url(#g1)" opacity="0.95"></rect>
+              <rect y="60" width="180" height="12" rx="6" fill="#eef2ff"></rect>
+              <rect y="84" width="200" height="12" rx="6" fill="#f8fafc"></rect>
+              <rect y="108" width="160" height="12" rx="6" fill="#f8fafc"></rect>
+            </g>
+            <!-- portfolio site mockup -->
+            <g transform="translate(340,72)">
+              <rect width="260" height="140" rx="8" fill="#fafafa" stroke="#eef2ff"></rect>
+              <rect y="156" width="260" height="180" rx="8" fill="#ffffff" stroke="#eef2ff"></rect>
+              <circle cx="40" cy="40" r="28" fill="#7c3aed"></circle>
+              <rect x="80" y="22" width="140" height="18" rx="8" fill="#06b6d4"></rect>
+            </g>
+            <!-- decorative connector -->
+            <path d="M300 160 C320 120, 340 120, 360 160" stroke="#c7d2fe" stroke-width="6" fill="none" stroke-linecap="round" opacity="0.9"></path>
+          </svg>
+        </div>
+      </section>
+
+      <section class="features fade-up delay-3">
+        <div class="feature">
+          <h4>AI Resume Parsing</h4>
+          <p>Upload a PDF or DOCX and let our AI extract your details into editable fields.</p>
+        </div>
+        <div class="feature">
+          <h4>Beautiful Themes</h4>
+          <p>Choose from modern, responsive portfolio themes designed to highlight your work.</p>
+        </div>
+        <div class="feature">
+          <h4>One-click Publish</h4>
+          <p>Generate a downloadable portfolio HTML and share it instantly.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+
+  <!-- Minimal inline script to enable reduced-motion preference handling -->
+  <script>
+    // Respect user's 'prefers-reduced-motion'
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      document.documentElement.classList.add('reduced-motion');
+    }
+  </script>
+</body>
+</html>

@@ -1,0 +1,116 @@
+<!-- SIDEBAR WITH PHOTO TEMPLATE -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{FULL_NAME} - Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; background: #f5f5f5; }
+        
+        .container { display: grid; grid-template-columns: 300px 1fr; min-height: 100vh; }
+        
+        /* Sidebar */
+        aside {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 40px 30px;
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            overflow-y: auto;
+        }
+        
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.2);
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 60px;
+        }
+        
+        aside h1 { font-size: 24px; margin-bottom: 5px; }
+        aside p { font-size: 14px; opacity: 0.9; margin-bottom: 30px; }
+        
+        aside h3 { font-size: 14px; margin-top: 20px; margin-bottom: 10px; opacity: 0.8; }
+        
+        .sidebar-skills { display: flex; flex-wrap: wrap; gap: 8px; }
+        .sidebar-skill { background: rgba(255, 255, 255, 0.2); padding: 6px 10px; border-radius: 20px; font-size: 12px; }
+        
+        .sidebar-contact { font-size: 13px; margin-top: 30px; }
+        .contact-item { margin-bottom: 8px; }
+        
+        /* Main content */
+        main { padding: 40px; }
+        
+        section { margin-bottom: 50px; }
+        section h2 { font-size: 28px; color: #667eea; margin-bottom: 20px; border-bottom: 2px solid #667eea; padding-bottom: 10px; }
+        
+        /* About */
+        .about-text { color: #555; line-height: 1.8; }
+        
+        /* Experience */
+        .job { margin-bottom: 30px; }
+        .job-title { font-size: 18px; font-weight: bold; color: #333; }
+        .job-meta { color: #667eea; font-size: 14px; }
+        .job-description { color: #555; margin-top: 10px; }
+        
+        /* Education */
+        .edu-item { margin-bottom: 20px; }
+        .edu-degree { font-size: 16px; font-weight: bold; }
+        .edu-school { color: #667eea; }
+        
+        /* Projects */
+        .project { margin-bottom: 25px; }
+        .project-title { font-size: 16px; font-weight: bold; color: #333; }
+        .project-link { color: #667eea; text-decoration: none; }
+        .project-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <aside>
+            <div class="profile-pic">👤</div>
+            <h1>{FULL_NAME}</h1>
+            <p>{JOB_TITLE}</p>
+            
+            <h3>SKILLS</h3>
+            <div class="sidebar-skills">
+                {SKILLS_TAGS}
+            </div>
+            
+            <div class="sidebar-contact">
+                <h3>CONTACT</h3>
+                {CONTACT_LINKS}
+            </div>
+        </aside>
+        
+        <main>
+            <section>
+                <h2>About</h2>
+                <p class="about-text">{SUMMARY}</p>
+            </section>
+            
+            <section>
+                <h2>Experience</h2>
+                {EXPERIENCE}
+            </section>
+            
+            <section>
+                <h2>Education</h2>
+                {EDUCATION}
+            </section>
+            
+            <section>
+                <h2>Projects</h2>
+                {PROJECTS}
+            </section>
+        </main>
+    </div>
+</body>
+</html>

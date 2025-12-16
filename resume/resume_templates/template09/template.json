@@ -1,0 +1,14 @@
+{
+  "name": "Developer Tech Grid",
+  "description": "Grid-based layout well-suited for developer CVs with skills and projects.",
+  "sections": {
+    "name": "AVERY DAVIS",
+    "title": "Software Engineer",
+    "summary": "Developer with a strong focus on building reliable, testable, and maintainable systems. Familiar with modern web tooling and CI/CD.",
+    "experience": "2022–Present — Senior Developer — Tesla AI Team\nBuilt services and developer tools that improved team velocity.\n\n2019–2022 — Full Stack Developer — Nimbus Labs\nImplemented backend services and dashboards.",
+    "education": "B.Tech — Computer Engineering — 2020",
+    "skills": "JavaScript • TypeScript • React • Node.js • Docker • AWS",
+    "contact": "+91 98765 43210 | avery.davis@email.com",
+    "links": ["https://github.com/averydavis"]
+  }
+}

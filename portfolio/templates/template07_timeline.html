@@ -1,0 +1,130 @@
+<!-- TIMELINE TEMPLATE -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{FULL_NAME} - Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: #f8f9fa; color: #333; line-height: 1.6; }
+        
+        /* Header */
+        header { background: white; padding: 60px 20px; text-align: center; border-bottom: 2px solid #667eea; }
+        header h1 { font-size: 48px; margin-bottom: 10px; }
+        header p { font-size: 20px; color: #667eea; }
+        
+        /* Container */
+        .container { max-width: 900px; margin: 0 auto; padding: 40px 20px; }
+        
+        /* About */
+        .about { background: white; padding: 30px; border-radius: 8px; margin-bottom: 40px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); }
+        .about h2 { color: #667eea; margin-bottom: 15px; }
+        .about p { line-height: 1.8; color: #555; }
+        
+        /* Skills */
+        .skills { background: white; padding: 30px; border-radius: 8px; margin-bottom: 40px; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); }
+        .skills h2 { color: #667eea; margin-bottom: 15px; }
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; }
+        .skill-tag { background: #f0f0f0; padding: 10px 15px; border-radius: 5px; text-align: center; }
+        
+        /* Timeline */
+        .timeline { position: relative; padding: 20px 0; }
+        .timeline:before { content: ''; position: absolute; left: 50%; transform: translateX(-50%); width: 2px; height: 100%; background: #667eea; }
+        
+        .timeline-item {
+            margin-bottom: 40px;
+            width: 45%;
+        }
+        
+        .timeline-item:nth-child(odd) { margin-left: 0; text-align: right; }
+        .timeline-item:nth-child(even) { margin-left: 55%; text-align: left; }
+        
+        .timeline-content {
+            background: white;
+            padding: 20px;
+            border-radius: 8px;
+            box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+        }
+        
+        .timeline-item:nth-child(odd) .timeline-content:after {
+            content: '';
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background: #667eea;
+            border-radius: 50%;
+            right: calc(-50% - 6px);
+            top: 25px;
+            border: 3px solid white;
+        }
+        
+        .timeline-item:nth-child(even) .timeline-content:after {
+            content: '';
+            position: absolute;
+            width: 12px;
+            height: 12px;
+            background: #667eea;
+            border-radius: 50%;
+            left: calc(-50% - 6px);
+            top: 25px;
+            border: 3px solid white;
+        }
+        
+        .timeline-content { position: relative; }
+        
+        .timeline-title { font-size: 18px; font-weight: bold; color: #333; margin-bottom: 5px; }
+        .timeline-meta { color: #667eea; font-size: 14px; margin-bottom: 10px; }
+        .timeline-description { color: #555; font-size: 14px; }
+        
+        /* Footer */
+        footer { background: white; padding: 30px 20px; text-align: center; color: #666; border-top: 1px solid #ddd; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>{FULL_NAME}</h1>
+        <p>{JOB_TITLE}</p>
+    </header>
+    
+    <div class="container">
+        <!-- About -->
+        <div class="about">
+            <h2>About</h2>
+            <p>{SUMMARY}</p>
+        </div>
+        
+        <!-- Skills -->
+        <div class="skills">
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                {SKILLS_TAGS}
+            </div>
+        </div>
+        
+        <!-- Experience Timeline -->
+        <div style="margin-bottom: 40px;">
+            <div style="background: white; padding: 30px; border-radius: 8px; text-align: center; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); margin-bottom: 30px;">
+                <h2 style="color: #667eea;">Professional Journey</h2>
+            </div>
+            <div class="timeline">
+                {EXPERIENCE}
+            </div>
+        </div>
+        
+        <!-- Education Timeline -->
+        <div>
+            <div style="background: white; padding: 30px; border-radius: 8px; text-align: center; box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1); margin-bottom: 30px;">
+                <h2 style="color: #667eea;">Education</h2>
+            </div>
+            <div class="timeline">
+                {EDUCATION}
+            </div>
+        </div>
+    </div>
+    
+    <footer>
+        {CONTACT_LINKS}
+    </footer>
+</body>
+</html>

@@ -1,0 +1,104 @@
+<!-- CARD TILE TEMPLATE -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{FULL_NAME} - Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #333; min-height: 100vh; padding: 40px 20px; }
+        
+        /* Header */
+        header { text-align: center; color: white; margin-bottom: 60px; }
+        header h1 { font-size: 52px; margin-bottom: 10px; }
+        header p { font-size: 20px; opacity: 0.9; }
+        
+        /* Container */
+        .container { max-width: 1200px; margin: 0 auto; }
+        
+        /* Card Grid */
+        .card-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 25px; }
+        
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 30px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .card:hover { transform: translateY(-5px); box-shadow: 0 15px 40px rgba(0, 0, 0, 0.3); }
+        
+        .card h2 { color: #667eea; margin-bottom: 20px; font-size: 22px; border-bottom: 2px solid #667eea; padding-bottom: 10px; }
+        
+        /* About Card */
+        .about-text { line-height: 1.8; color: #555; }
+        
+        /* Skills Card */
+        .skills-list { display: flex; flex-wrap: wrap; gap: 10px; }
+        .skill-tag { background: #f0f0f0; padding: 8px 12px; border-radius: 5px; font-size: 14px; }
+        
+        /* Experience Card */
+        .job { margin-bottom: 25px; padding-bottom: 20px; border-bottom: 1px solid #eee; }
+        .job:last-child { border-bottom: none; }
+        .job-title { font-weight: bold; color: #333; }
+        .job-meta { color: #667eea; font-size: 13px; margin: 5px 0; }
+        .job-description { color: #555; font-size: 14px; margin-top: 8px; }
+        
+        /* Education Card */
+        .edu-item { margin-bottom: 15px; }
+        .edu-degree { font-weight: bold; color: #333; }
+        .edu-meta { color: #667eea; font-size: 13px; }
+        
+        /* Projects Card */
+        .project { margin-bottom: 20px; padding-bottom: 15px; border-bottom: 1px solid #eee; }
+        .project:last-child { border-bottom: none; }
+        .project-title { font-weight: bold; color: #333; margin-bottom: 5px; }
+        .project-link { color: #667eea; text-decoration: none; }
+        .project-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>{FULL_NAME}</h1>
+        <p>{JOB_TITLE}</p>
+    </header>
+    
+    <div class="container">
+        <div class="card-grid">
+            <!-- About Card -->
+            <div class="card">
+                <h2>About</h2>
+                <p class="about-text">{SUMMARY}</p>
+            </div>
+            
+            <!-- Skills Card -->
+            <div class="card">
+                <h2>Skills</h2>
+                <div class="skills-list">
+                    {SKILLS_TAGS}
+                </div>
+            </div>
+            
+            <!-- Experience Card -->
+            <div class="card">
+                <h2>Experience</h2>
+                {EXPERIENCE}
+            </div>
+            
+            <!-- Education Card -->
+            <div class="card">
+                <h2>Education</h2>
+                {EDUCATION}
+            </div>
+            
+            <!-- Projects Card -->
+            <div class="card">
+                <h2>Projects</h2>
+                {PROJECTS}
+            </div>
+        </div>
+    </div>
+</body>
+</html>

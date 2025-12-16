@@ -1,0 +1,14 @@
+{
+  "name": "Black Elegant",
+  "description": "Dark, elegant resume with strong typography and accent color.",
+  "sections": {
+    "name": "AVERY DAVIS",
+    "title": "Software Engineer",
+    "summary": "Creative and analytical professional skilled in building scalable web services and intuitive UIs.",
+    "experience": "2022–Present — Senior Developer — Tesla AI Team\nLed backend and integration work, improving system throughput and reliability.\n\n2019–2022 — Full Stack Developer — Nimbus Labs\nDelivered customer-facing dashboards and robust REST APIs.",
+    "education": "B.Tech — Computer Engineering — 2020",
+    "skills": "JavaScript • React • PHP • Node.js • AWS",
+    "contact": "+91 98765 43210 | avery.davis@email.com",
+    "links": ["https://github.com/averydavis"]
+  }
+}

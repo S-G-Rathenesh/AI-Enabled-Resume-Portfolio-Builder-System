@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{name}} - Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0f172a; color: #e2e8f0; }
+        
+        .container { max-width: 900px; margin: 0 auto; padding: 60px 20px; }
+        
+        header { margin-bottom: 60px; border-left: 4px solid #ec4899; padding-left: 24px; }
+        header h1 { font-size: 48px; font-weight: 700; color: #ec4899; margin-bottom: 8px; text-shadow: 0 0 20px rgba(236, 72, 153, 0.3); }
+        header p { font-size: 24px; color: #8b5cf6; margin-bottom: 12px; }
+        .subtitle { font-size: 16px; color: #94a3b8; margin-bottom: 20px; }
+        
+        .social-links { display: flex; gap: 16px; }
+        .social-links a { color: #ec4899; text-decoration: none; font-weight: 600; transition: color 0.3s; }
+        .social-links a:hover { color: #8b5cf6; }
+        
+        section { margin-bottom: 50px; background: rgba(15, 23, 42, 0.8); border: 1px solid rgba(148, 163, 184, 0.2); border-radius: 12px; padding: 30px; }
+        section h2 { font-size: 24px; font-weight: 700; color: #ec4899; margin-bottom: 20px; }
+        
+        .skill-badges { display: flex; flex-wrap: wrap; gap: 10px; }
+        .skill-badge { background: rgba(236, 72, 153, 0.1); border: 1px solid rgba(236, 72, 153, 0.3); color: #ec4899; padding: 8px 14px; border-radius: 6px; font-size: 14px; }
+        
+        .exp-item { margin-bottom: 20px; }
+        .exp-header { display: flex; justify-content: space-between; margin-bottom: 8px; }
+        .exp-title { font-size: 18px; font-weight: 700; color: #e2e8f0; }
+        .exp-company { color: #8b5cf6; font-weight: 600; }
+        .exp-date { color: #64748b; font-size: 14px; }
+        .exp-desc { color: #cbd5e1; line-height: 1.6; margin-top: 8px; }
+        
+        footer { text-align: center; padding-top: 40px; border-top: 1px solid rgba(148, 163, 184, 0.2); color: #64748b; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>{{name}}</h1>
+            <p>{{title}}</p>
+            <p class="subtitle">{{summary}}</p>
+            <div class="social-links">
+                {{#github}}<a href="{{github}}" target="_blank">GitHub</a>{{/github}}
+                {{#linkedin}}<a href="{{linkedin}}" target="_blank">LinkedIn</a>{{/linkedin}}
+                {{#email}}<a href="mailto:{{email}}">{{email}}</a>{{/email}}
+            </div>
+        </header>
+
+        {{#skills}}
+        <section>
+            <h2>⚡ Skills</h2>
+            <div class="skill-badges">
+                {{#skillsList}}<div class="skill-badge">{{.}}</div>{{/skillsList}}
+            </div>
+        </section>
+        {{/skills}}
+
+        {{#experience}}
+        <section>
+            <h2>💼 Experience</h2>
+            {{#expList}}
+            <div class="exp-item">
+                <div class="exp-header">
+                    <div>
+                        <div class="exp-title">{{title}}</div>
+                        <div class="exp-company">{{company}}</div>
+                    </div>
+                    <div class="exp-date">{{duration}}</div>
+                </div>
+                <div class="exp-desc">{{description}}</div>
+            </div>
+            {{/expList}}
+        </section>
+        {{/experience}}
+
+        {{#education}}
+        <section>
+            <h2>🎓 Education</h2>
+            {{#eduList}}
+            <div class="exp-item">
+                <div class="exp-title">{{degree}}</div>
+                <div class="exp-company">{{school}}</div>
+                <div class="exp-date">{{year}}</div>
+            </div>
+            {{/eduList}}
+        </section>
+        {{/education}}
+
+        <footer>
+            <p>© 2024 {{name}}. Built with precision.</p>
+        </footer>
+    </div>
+</body>
+</html>

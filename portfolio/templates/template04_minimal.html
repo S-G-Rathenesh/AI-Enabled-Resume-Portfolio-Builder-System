@@ -1,0 +1,93 @@
+<!-- MINIMAL CLEAN TEMPLATE -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{FULL_NAME} - Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Georgia', serif; line-height: 1.7; background: #fafafa; color: #333; }
+        
+        /* Header */
+        header { background: white; padding: 50px 20px; border-bottom: 1px solid #eee; text-align: center; }
+        header h1 { font-size: 44px; margin-bottom: 5px; font-weight: 400; letter-spacing: 2px; }
+        header p { font-size: 18px; color: #666; font-weight: 300; letter-spacing: 1px; }
+        
+        /* Container */
+        .container { max-width: 900px; margin: 0 auto; padding: 50px 20px; }
+        
+        /* Section */
+        section { margin-bottom: 60px; }
+        section h2 { font-size: 24px; font-weight: 400; letter-spacing: 1px; margin-bottom: 25px; position: relative; padding-bottom: 10px; }
+        section h2:after { content: ''; display: block; width: 30px; height: 1px; background: #333; position: absolute; bottom: 0; left: 0; }
+        
+        /* About */
+        .about-text { font-size: 15px; line-height: 1.8; color: #555; }
+        
+        /* Skills */
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 15px; }
+        .skill-tag { padding: 10px 15px; border: 1px solid #ddd; text-align: center; font-size: 14px; }
+        
+        /* Experience */
+        .job { margin-bottom: 35px; }
+        .job-title { font-size: 16px; font-weight: 600; }
+        .job-meta { color: #666; font-size: 14px; margin: 5px 0; }
+        .job-description { color: #555; font-size: 14px; margin-top: 8px; }
+        
+        /* Education */
+        .edu-item { margin-bottom: 25px; }
+        .edu-degree { font-size: 16px; font-weight: 600; }
+        .edu-meta { color: #666; font-size: 14px; }
+        
+        /* Projects */
+        .project { margin-bottom: 30px; }
+        .project-title { font-size: 16px; font-weight: 600; margin-bottom: 5px; }
+        .project-description { color: #555; font-size: 14px; }
+        .project-link { color: #333; text-decoration: underline; }
+        .project-link:hover { opacity: 0.7; }
+        
+        /* Footer */
+        footer { background: white; padding: 30px 20px; text-align: center; color: #666; border-top: 1px solid #eee; font-size: 13px; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>{FULL_NAME}</h1>
+        <p>{JOB_TITLE}</p>
+    </header>
+    
+    <div class="container">
+        <section>
+            <h2>About</h2>
+            <p class="about-text">{SUMMARY}</p>
+        </section>
+        
+        <section>
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                {SKILLS_TAGS}
+            </div>
+        </section>
+        
+        <section>
+            <h2>Experience</h2>
+            {EXPERIENCE}
+        </section>
+        
+        <section>
+            <h2>Education</h2>
+            {EDUCATION}
+        </section>
+        
+        <section>
+            <h2>Projects</h2>
+            {PROJECTS}
+        </section>
+    </div>
+    
+    <footer>
+        {CONTACT_LINKS}
+    </footer>
+</body>
+</html>

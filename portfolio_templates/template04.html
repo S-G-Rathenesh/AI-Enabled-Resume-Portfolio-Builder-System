@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{name}} - Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: Georgia, serif; background: #faf9f7; color: #333; }
+        
+        .container { max-width: 900px; margin: 0 auto; }
+        
+        .hero { background: linear-gradient(135deg, #78716c, #5f5248); color: white; padding: 80px 40px; text-align: center; }
+        .hero h1 { font-size: 56px; font-weight: 400; letter-spacing: 2px; margin-bottom: 12px; }
+        .hero p { font-size: 22px; font-weight: 300; margin-bottom: 20px; }
+        .contact-info { font-size: 14px; letter-spacing: 1px; }
+        .contact-info a { color: #fff; text-decoration: none; margin: 0 12px; }
+        
+        .content { padding: 60px 40px; }
+        
+        .section { margin-bottom: 50px; }
+        .section h2 { font-size: 18px; font-weight: 700; text-transform: uppercase; letter-spacing: 2px; margin-bottom: 20px; border-bottom: 2px solid #333; padding-bottom: 12px; }
+        
+        .skill-list { display: flex; flex-wrap: wrap; gap: 20px; }
+        .skill-item { flex: 0 0 45%; }
+        
+        .exp-item { margin-bottom: 30px; }
+        .exp-title { font-size: 16px; font-weight: 700; }
+        .exp-meta { font-size: 13px; color: #666; margin-bottom: 8px; }
+        .exp-desc { font-size: 14px; line-height: 1.7; color: #555; }
+        
+        footer { text-align: center; padding: 40px; border-top: 1px solid #ddd; font-size: 13px; color: #999; }
+    </style>
+</head>
+<body>
+    <div class="hero">
+        <h1>{{name}}</h1>
+        <p>{{title}}</p>
+        <div class="contact-info">
+            {{#email}}<a href="mailto:{{email}}">{{email}}</a>{{/email}}
+            {{#phone}}<a href="tel:{{phone}}">{{phone}}</a>{{/phone}}
+            {{#github}}<a href="{{github}}" target="_blank">GitHub</a>{{/github}}
+            {{#linkedin}}<a href="{{linkedin}}" target="_blank">LinkedIn</a>{{/linkedin}}
+        </div>
+    </div>
+    
+    <div class="container">
+        <div class="content">
+            {{#summary}}<div class="section">
+                <h2>Professional Summary</h2>
+                <p>{{summary}}</p>
+            </div>{{/summary}}
+            
+            {{#skills}}<div class="section">
+                <h2>Core Competencies</h2>
+                <div class="skill-list">
+                    {{#skillsList}}<div class="skill-item">• {{.}}</div>{{/skillsList}}
+                </div>
+            </div>{{/skills}}
+            
+            {{#experience}}<div class="section">
+                <h2>Professional Experience</h2>
+                {{#expList}}
+                <div class="exp-item">
+                    <div class="exp-title">{{title}}</div>
+                    <div class="exp-meta">{{company}} • {{duration}}</div>
+                    <div class="exp-desc">{{description}}</div>
+                </div>
+                {{/expList}}
+            </div>{{/experience}}
+            
+            {{#education}}<div class="section">
+                <h2>Education</h2>
+                {{#eduList}}
+                <div class="exp-item">
+                    <div class="exp-title">{{degree}}</div>
+                    <div class="exp-meta">{{school}} • {{year}}</div>
+                </div>
+                {{/eduList}}
+            </div>{{/education}}
+        </div>
+        
+        <footer>© 2024 {{name}}. All rights reserved.</footer>
+    </div>
+</body>
+</html>

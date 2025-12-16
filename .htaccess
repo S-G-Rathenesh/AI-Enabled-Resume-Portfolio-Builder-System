@@ -1,0 +1,16 @@
+# Basic rewrite rules for resume_builder
+<IfModule mod_rewrite.c>
+    RewriteEngine On
+    RewriteBase /resume_builder/
+
+    # If a file or directory exists, serve it directly
+    RewriteCond %{REQUEST_FILENAME} -f [OR]
+    RewriteCond %{REQUEST_FILENAME} -d
+    RewriteRule ^ - [L]
+
+    # Otherwise, you may add front-controller rules here if desired
+    # For now, do not rewrite other requests.
+</IfModule>
+
+# Notes:
+# AllowOverride All must be set in Apache config for this .htaccess to be applied.

@@ -1,0 +1,151 @@
+<!-- MODERN MINIMAL TEMPLATE -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{FULL_NAME} - Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; line-height: 1.6; color: #333; background:#f5f8ff; }
+
+        /* Animations */
+        @keyframes fadeSlide {
+            from { opacity: 0; transform: translateY(18px); }
+            to   { opacity: 1; transform: translateY(0); }
+        }
+        @keyframes pulseLine {
+            0% { width: 32px; opacity: 0.6; }
+            50% { width: 64px; opacity: 1; }
+            100% { width: 32px; opacity: 0.6; }
+        }
+
+        /* Utility animation hooks */
+        .fade-in { animation: fadeSlide 0.6s ease forwards; }
+        .stagger > * { opacity: 0; animation: fadeSlide 0.7s ease forwards; }
+        .stagger > *:nth-child(1) { animation-delay: 0.05s; }
+        .stagger > *:nth-child(2) { animation-delay: 0.12s; }
+        .stagger > *:nth-child(3) { animation-delay: 0.18s; }
+        .stagger > *:nth-child(4) { animation-delay: 0.24s; }
+        .stagger > *:nth-child(5) { animation-delay: 0.30s; }
+
+        /* Divider accent */
+        .section-line {
+            height: 3px;
+            background: linear-gradient(90deg, #667eea, #a855f7);
+            border-radius: 999px;
+            width: 64px;
+            animation: pulseLine 2.2s ease-in-out infinite;
+            margin: 12px 0 18px 0;
+        }
+        
+        /* Header */
+        header {
+            background: radial-gradient(circle at 20% 20%, #7c8cfb 0%, rgba(102,126,234,0.25) 32%), linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 72px 24px 56px;
+            text-align: center;
+            box-shadow: 0 18px 40px rgba(89, 106, 255, 0.25);
+            position: relative;
+            overflow: hidden;
+        }
+        header::after {
+            content: '';
+            position: absolute;
+            width: 240px; height: 240px;
+            background: radial-gradient(circle, rgba(255,255,255,0.22) 0%, rgba(255,255,255,0) 60%);
+            top: -40px; right: -60px;
+            filter: blur(1px);
+        }
+        header h1 { font-size: 48px; margin-bottom: 10px; letter-spacing: 0.4px; }
+        header p { font-size: 20px; opacity: 0.92; }
+        
+        /* Container */
+        .container { max-width: 1100px; margin: 0 auto; padding: 48px 22px 64px; }
+        
+        /* Section */
+        section { margin-bottom: 50px; background: #fff; border-radius: 14px; padding: 24px 26px; box-shadow: 0 14px 32px rgba(17,24,39,0.08); }
+        section h2 { font-size: 24px; margin: 0; }
+        
+        /* About */
+        .about-text { font-size: 16px; line-height: 1.8; color: #555; }
+        
+        /* Skills */
+        .skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 12px; }
+        .skill-tag { background: #f7f8ff; padding: 10px 15px; border-radius: 999px; text-align: center; font-weight: 600; color: #455; border: 1px solid rgba(102,126,234,0.25); transition: transform 0.2s ease, box-shadow 0.2s ease; }
+        .skill-tag:hover { transform: translateY(-2px); box-shadow: 0 8px 18px rgba(102,126,234,0.18); }
+        
+        /* Experience */
+        .job { margin-bottom: 30px; border-left: 4px solid #667eea; padding-left: 20px; }
+        .job-title { font-size: 18px; font-weight: bold; color: #333; }
+        .job-company { color: #667eea; font-weight: 600; }
+        .job-duration { color: #999; font-size: 14px; }
+        .job-description { color: #555; margin-top: 10px; }
+        
+        /* Education */
+        .edu-item { margin-bottom: 20px; }
+        .edu-degree { font-size: 18px; font-weight: bold; }
+        .edu-school { color: #667eea; }
+        .edu-year { color: #999; font-size: 14px; }
+        
+        /* Projects */
+        .project { margin-bottom: 25px; }
+        .project-title { font-size: 18px; font-weight: bold; color: #333; }
+        .project-description { color: #555; margin-top: 5px; }
+        .project-link { color: #667eea; text-decoration: none; }
+        .project-link:hover { text-decoration: underline; }
+        
+        /* Footer */
+        footer { background: #f8f8f8; padding: 30px 20px; text-align: center; color: #666; border-top: 1px solid #ddd; }
+        .contact-info { font-size: 14px; }
+        .contact-info a { color: #667eea; text-decoration: none; }
+        .contact-info a:hover { text-decoration: underline; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>{FULL_NAME}</h1>
+        <p>{JOB_TITLE}</p>
+    </header>
+    
+    <div class="container">
+        <!-- About -->
+        <section>
+            <h2>About</h2>
+            <p class="about-text">{SUMMARY}</p>
+        </section>
+        
+        <!-- Skills -->
+        <section>
+            <h2>Skills</h2>
+            <div class="skills-grid">
+                {SKILLS_TAGS}
+            </div>
+        </section>
+        
+        <!-- Experience -->
+        <section>
+            <h2>Experience</h2>
+            {EXPERIENCE}
+        </section>
+        
+        <!-- Education -->
+        <section>
+            <h2>Education</h2>
+            {EDUCATION}
+        </section>
+        
+        <!-- Projects -->
+        <section>
+            <h2>Projects</h2>
+            {PROJECTS}
+        </section>
+    </div>
+    
+    <footer>
+        <div class="contact-info">
+            {CONTACT_LINKS}
+        </div>
+    </footer>
+</body>
+</html>

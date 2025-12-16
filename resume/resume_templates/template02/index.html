@@ -1,0 +1,31 @@
+<!doctype html>
+<html><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Template 02 - Black & Gold</title>
+<style>
+*{box-sizing:border-box}
+html,body{width:100%;height:auto;margin:0;padding:0}
+body{font-family:Georgia,serif;color:#222;background:#fbfaf8;padding:24px}
+.resume{max-width:800px;margin:0 auto;background:#fff;color:#111;padding:28px;border-left:6px solid #b88b00;min-height:auto}
+.header{display:flex;gap:16px;margin-bottom:20px;align-items:flex-start}
+#profileImg{width:100px;height:100px;border-radius:50%;border:3px solid #b88b00;object-fit:cover;flex-shrink:0}
+.header-text{flex:1}
+.name{font-size:28px;font-weight:700;margin:0 0 4px 0}
+.title{font-size:16px;color:#666;margin:0}
+.section{margin-top:18px;page-break-inside:avoid}
+.section h3{color:#b88b00;margin:8px 0;font-size:16px}
+.section div{line-height:1.6;margin-top:6px}
+</style>
+</head><body>
+<div class="resume">
+<div class="header">
+  <img id="profileImg" src="" alt="Profile" style="display:none">
+  <div class="header-text">
+    <div class="name">Your Name</div>
+    <div class="title">Your Title</div>
+  </div>
+</div>
+<div class="section"><h3>Profile</h3><div>One-line profile.</div></div>
+<div class="section"><h3>Experience</h3><div>Details here.</div></div>
+<div class="section" style="display:none"><h3>Skills</h3><div></div></div>
+<div class="section" style="display:none"><h3>Education</h3><div></div></div>
+</div></body></html>

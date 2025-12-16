@@ -1,0 +1,14 @@
+{
+  "name": "Light Pink Feminine Resume",
+  "description": "Soft pink accents and a friendly, modern layout tailored for creative professionals.",
+  "sections": {
+    "name": "AVERY DAVIS",
+    "title": "Software Engineer",
+    "summary": "Designer-minded engineer focused on polished user experiences and maintainable code. Experienced across frontend and backend.",
+    "experience": "2022–Present — Senior Developer — Tesla AI Team\nDrove UI improvements and backend optimizations.\n\n2019–2022 — Full Stack Developer — Nimbus Labs\nDelivered features for analytics and customer reporting.",
+    "education": "B.Tech — Computer Engineering — 2020",
+    "skills": "React • HTML/CSS • JavaScript • PHP • SQL",
+    "contact": "+91 98765 43210 | avery.davis@email.com",
+    "links": ["https://github.com/averydavis","https://avery.dev"]
+  }
+}

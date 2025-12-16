@@ -1,0 +1,9 @@
+body{font-family:Inter,system-ui,Segoe UI,Arial}
+.editor-root{display:flex;gap:20px;padding:20px}
+.editor-form{width:360px;background:#fff;padding:16px;border-radius:10px;box-shadow:0 8px 20px rgba(2,6,23,0.06)}
+.editor-preview{flex:1;background:#fff;padding:16px;border-radius:10px;min-height:480px;box-shadow:0 8px 20px rgba(2,6,23,0.06)}
+.field-row{margin-bottom:12px}
+.field-row label{display:block;font-weight:600;margin-bottom:6px}
+.field-row input,.field-row textarea{width:100%;padding:8px;border:1px solid #e6eef8;border-radius:8px}
+.actions{display:flex;gap:8px;margin-top:12px}
+.small-muted{color:#6b7280;font-size:13px}

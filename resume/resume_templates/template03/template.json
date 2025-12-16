@@ -1,0 +1,14 @@
+{
+  "name": "Modern Blue Corporate",
+  "description": "Corporate resume with blue accents and structured sections.",
+  "sections": {
+    "name": "AVERY DAVIS",
+    "title": "Software Engineer",
+    "summary": "Dedicated developer with experience building scalable web applications and APIs. Passionate about code quality and system design.",
+    "experience": "2022–Present — Senior Developer — Tesla AI Team\nImproved platform stability and delivered new automation features.\n\n2019–2022 — Full Stack Developer — Nimbus Labs\nBuilt customer-facing analytics features and backend services.",
+    "education": "B.Tech — Computer Engineering — 2020",
+    "skills": "JavaScript • React • PHP • SQL • AWS",
+    "contact": "+91 98765 43210 | avery.davis@email.com",
+    "links": ["https://github.com/averydavis"]
+  }
+}

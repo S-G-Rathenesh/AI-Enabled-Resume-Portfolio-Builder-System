@@ -1,0 +1,121 @@
+<!-- Resume Export Buttons Template -->
+<!-- Add this to your resume builder/editor page -->
+
+<div class="export-controls" style="margin: 20px 0; display: flex; gap: 10px; flex-wrap: wrap;">
+    
+    <!-- Download PDF Button -->
+    <button 
+        id="downloadPdfBtn" 
+        class="btn btn-primary btn-pdf"
+        data-export="pdf"
+        title="Download resume as PDF (matching template design)"
+        style="
+            padding: 10px 20px;
+            background-color: #dc3545;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        "
+        onmouseover="this.style.backgroundColor='#c82333'"
+        onmouseout="this.style.backgroundColor='#dc3545'"
+    >
+        <span style="margin-right: 5px;">📄</span> Download PDF
+    </button>
+
+    <!-- Download Word Button -->
+    <button 
+        id="downloadWordBtn" 
+        class="btn btn-primary btn-word"
+        data-export="word"
+        title="Download resume as Word document (.docx)"
+        style="
+            padding: 10px 20px;
+            background-color: #0d6efd;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        "
+        onmouseover="this.style.backgroundColor='#0a58ca'"
+        onmouseout="this.style.backgroundColor='#0d6efd'"
+    >
+        <span style="margin-right: 5px;">📝</span> Download Word
+    </button>
+
+    <!-- Download Text Button (Optional) -->
+    <button 
+        id="downloadTextBtn" 
+        class="btn btn-secondary btn-text"
+        data-export="text"
+        title="Download resume as plain text"
+        style="
+            padding: 10px 20px;
+            background-color: #6c757d;
+            color: white;
+            border: none;
+            border-radius: 4px;
+            cursor: pointer;
+            font-weight: 500;
+            transition: background-color 0.3s ease;
+        "
+        onmouseover="this.style.backgroundColor='#5a6268'"
+        onmouseout="this.style.backgroundColor='#6c757d'"
+    >
+        <span style="margin-right: 5px;">📋</span> Download Text
+    </button>
+
+</div>
+
+<!-- Include Required Libraries in HTML Head -->
+<script>
+    // Helper: Load external scripts
+    function loadScript(src) {
+        return new Promise((resolve, reject) => {
+            const script = document.createElement('script');
+            script.src = src;
+            script.onload = resolve;
+            script.onerror = reject;
+            document.head.appendChild(script);
+        });
+    }
+
+    // Load libraries on page load
+    document.addEventListener('DOMContentLoaded', async function() {
+        try {
+            // Load jsPDF
+            if (typeof window.jspdf === 'undefined') {
+                await loadScript('https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js');
+            }
+
+            // Load html2canvas
+            if (typeof window.html2canvas === 'undefined') {
+                await loadScript('https://cdnjs.cloudflare.com/ajax/libs/html2canvas/1.4.1/html2canvas.min.js');
+            }
+
+            // Load docx library
+            if (typeof window.docx === 'undefined') {
+                await loadScript('https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.js');
+            }
+
+            console.log('✓ All export libraries loaded successfully');
+        } catch (error) {
+            console.error('✗ Failed to load export libraries:', error);
+        }
+    });
+</script>
+
+<!-- Include Export System Script -->
+<script src="/resume_builder/assets/js/export-system.js"></script>
+
+<!-- Or manually use the exporter: -->
+<script>
+    // Manual usage example:
+    // const exporter = new ResumeExporter('#preview', '#resumeForm');
+    // await exporter.exportPDF();
+    // await exporter.exportWord();
+</script>

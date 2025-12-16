@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="420" height="300" viewBox="0 0 420 300">
+  <rect width="100%" height="100%" fill="#ffffff"/>
+  <rect x="12" y="12" width="396" height="276" rx="10" fill="#fbfdff" stroke="#e6eef8"/>
+  <!-- left column -->
+  <text x="28" y="48" font-family="Poppins, Inter" font-size="14" font-weight="700" fill="#0f172a">Daniel Gallego</text>
+  <text x="28" y="64" font-family="Inter" font-size="9" fill="#6b7280">daniel.gallego@email.com • +91 98765 43210</text>
+  <text x="28" y="80" font-family="Inter" font-size="9" fill="#6b7280">LinkedIn.com/in/danielgallego</text>
+
+  <text x="28" y="100" font-family="Inter" font-size="10" fill="#111827">Summary: Innovative software developer with 3+ years building web apps and APIs.</text>
+
+  <!-- skills bullets -->
+  <g transform="translate(28,116)" font-family="Inter" font-size="9" fill="#374151">
+    <g transform="translate(0,0)"><circle cx="6" cy="-6" r="2.8" fill="#60a5fa"/><text x="14" y="0">React • JavaScript • PHP</text></g>
+    <g transform="translate(0,16)"><circle cx="6" cy="-6" r="2.8" fill="#60a5fa"/><text x="14" y="0">Python • SQL • AWS</text></g>
+  </g>
+
+  <!-- right column experience box -->
+  <rect x="180" y="110" width="216" height="72" rx="6" fill="#fff" stroke="#eef2ff"/>
+  <text x="188" y="130" font-family="Inter" font-size="10" font-weight="600" fill="#0f172a">Software Engineer — Infosys (2022–Present)</text>
+  <text x="188" y="146" font-family="Inter" font-size="9" fill="#475569">Built full-stack systems reducing process time by 40% and designed REST APIs.</text>
+
+  <rect x="180" y="188" width="216" height="36" rx="6" fill="#fff" stroke="#f1f5f9"/>
+  <text x="188" y="206" font-family="Inter" font-size="9" fill="#0f172a">B.Tech – Computer Science — Anna University</text>
+
+  <text x="28" y="268" fill="#94a3b8" font-size="11">Two Column</text>
+</svg>

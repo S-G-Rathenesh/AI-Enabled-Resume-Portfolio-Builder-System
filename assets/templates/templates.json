@@ -1,0 +1,12 @@
+[
+  { "id": "template_01", "name": "Modern Minimal", "thumbnail": "assets/templates/thumbnails/template_01.svg", "path": "assets/templates/template_01/index.html" },
+  { "id": "template_02", "name": "Professional Dark", "thumbnail": "assets/templates/thumbnails/template_02.svg", "path": "assets/templates/template_02/index.html" },
+  { "id": "template_03", "name": "Two Column", "thumbnail": "assets/templates/thumbnails/template_03.svg", "path": "assets/templates/template_03/index.html" },
+  { "id": "template_04", "name": "Creative Color", "thumbnail": "assets/templates/thumbnails/template_04.svg", "path": "assets/templates/template_04/index.html" },
+  { "id": "template_05", "name": "Tech CV", "thumbnail": "assets/templates/thumbnails/template_05.svg", "path": "assets/templates/template_05/index.html" },
+  { "id": "template_06", "name": "Executive", "thumbnail": "assets/templates/thumbnails/template_06.svg", "path": "assets/templates/template_06/index.html" },
+  { "id": "template_07", "name": "Student Resume", "thumbnail": "assets/templates/thumbnails/template_07.svg", "path": "assets/templates/template_07/index.html" },
+  { "id": "template_08", "name": "Designer Portfolio", "thumbnail": "assets/templates/thumbnails/template_08.svg", "path": "assets/templates/template_08/index.html" },
+  { "id": "template_09", "name": "Simple Timeline", "thumbnail": "assets/templates/thumbnails/template_09.svg", "path": "assets/templates/template_09/index.html" },
+  { "id": "template_10", "name": "Modern Photo", "thumbnail": "assets/templates/thumbnails/template_10.svg", "path": "assets/templates/template_10/index.html" }
+]

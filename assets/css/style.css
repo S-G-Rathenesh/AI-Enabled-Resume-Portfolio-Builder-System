@@ -1,0 +1,21 @@
+/* Basic styles for Build-it (Resume Builder) */
+:root{--accent:#2b7cff}
+*{box-sizing:border-box}
+body{font-family:Inter,Segoe UI,Arial,Helvetica,sans-serif;background:#f8f9fb;margin:0;color:#111}
+.container{max-width:1100px;margin:20px auto;padding:16px}
+.topbar{display:flex;justify-content:space-between;align-items:center}
+.btn{display:inline-block;padding:8px 12px;background:var(--accent);color:#fff;border-radius:6px;text-decoration:none}
+.panel{background:#fff;padding:16px;border-radius:8px;box-shadow:0 1px 4px rgba(0,0,0,.06)}
+.two-col{display:grid;grid-template-columns:1fr 380px;gap:16px}
+.resume-card{background:#fff;padding:16px;border-radius:6px}
+label{display:block;margin-bottom:8px}
+input,textarea{width:100%;padding:8px;margin-top:6px;border:1px solid #ddd;border-radius:6px}
+.list{list-style:none;padding:0}
+.list li{padding:8px 0;border-bottom:1px solid #eee}
+.actions a{margin-right:8px}
+.themes{display:flex;gap:12px}
+.theme-card{background:#fff;padding:12px;border-radius:6px;flex:1}
+.auth-panel{max-width:420px;margin:60px auto;padding:16px}
+.error{background:#ffe6e6;padding:8px;border-radius:6px;color:#900}
+.success{background:#e6ffea;padding:8px;border-radius:6px;color:#090}
+@media (max-width:900px){.two-col{grid-template-columns:1fr}.themes{flex-direction:column}}

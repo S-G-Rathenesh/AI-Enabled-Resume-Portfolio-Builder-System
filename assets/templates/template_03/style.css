@@ -1,0 +1,5 @@
+body{font-family:Inter,Arial;background:#fff}
+.resume.two-column{display:flex;max-width:760px;margin:18px auto;border-radius:8px}
+.left{width:220px;padding:18px;background:#f1f5f9}
+.right{flex:1;padding:18px}
+.badges span{display:inline-block;background:#eef2ff;padding:6px;border-radius:999px}

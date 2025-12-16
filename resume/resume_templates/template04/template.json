@@ -1,0 +1,14 @@
+{
+  "name": "Two-Column Creative",
+  "description": "Two-column creative layout with a clear left column and visual accents.",
+  "sections": {
+    "name": "AVERY DAVIS",
+    "title": "Software Engineer",
+    "summary": "Versatile engineer balancing product thinking with strong technical skills; experienced in frontend and backend systems.",
+    "experience": "2022–Present — Senior Developer — Tesla AI Team\nBuilt automation tools and led feature launches that increased engagement.\n\n2019–2022 — Full Stack Developer — Nimbus Labs\nImplemented end-to-end features for analytics and reporting.",
+    "education": "B.Tech — Computer Engineering — 2020",
+    "skills": "React • Vue • Node.js • PHP • SQL",
+    "contact": "+91 98765 43210 | avery.davis@email.com",
+    "links": ["https://github.com/averydavis","https://avery.dev"]
+  }
+}

@@ -1,0 +1,170 @@
+<!-- CREATIVE ARTISTIC TEMPLATE -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{FULL_NAME} - Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: 'Poppins', sans-serif; background: #f0ecf2; color: #333; overflow-x: hidden; }
+        
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-10px); } }
+        @keyframes slide-in { from { opacity: 0; transform: translateX(-50px); } to { opacity: 1; transform: translateX(0); } }
+        
+        /* Header */
+        header {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 100px 20px;
+            text-align: center;
+            clip-path: polygon(0 0, 100% 0, 100% 80%, 0 100%);
+            position: relative;
+        }
+        
+        header:before {
+            content: '';
+            position: absolute;
+            top: -50px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: 150px;
+            height: 150px;
+            background: white;
+            border-radius: 50%;
+            opacity: 0.1;
+            animation: float 6s ease-in-out infinite;
+        }
+        
+        header h1 { font-size: 48px; margin-bottom: 10px; font-weight: 700; position: relative; }
+        header p { font-size: 20px; opacity: 0.95; position: relative; }
+        
+        /* Container */
+        .container { max-width: 1100px; margin: 0 auto; padding: 60px 20px; }
+        
+        /* About */
+        .about {
+            background: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin-bottom: 50px;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+            border-left: 6px solid #f5576c;
+            animation: slide-in 0.8s ease;
+        }
+        .about h2 { color: #f5576c; margin-bottom: 20px; font-size: 28px; }
+        .about p { font-size: 16px; line-height: 1.8; color: #555; }
+        
+        /* Section Title */
+        .section-title {
+            font-size: 32px;
+            color: #f093fb;
+            margin-bottom: 30px;
+            padding-bottom: 15px;
+            border-bottom: 3px dashed #f5576c;
+            display: inline-block;
+        }
+        
+        /* Skills */
+        .skills-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+            gap: 15px;
+            margin-bottom: 50px;
+        }
+        
+        .skill-bubble {
+            background: linear-gradient(135deg, #f093fb, #f5576c);
+            color: white;
+            padding: 20px;
+            border-radius: 50%;
+            text-align: center;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 600;
+            font-size: 13px;
+            box-shadow: 0 5px 20px rgba(245, 87, 108, 0.3);
+            transition: transform 0.3s ease;
+            height: 120px;
+            width: 120px;
+        }
+        
+        .skill-bubble:hover { transform: scale(1.1) rotate(5deg); }
+        
+        /* Card Section */
+        .cards-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 25px;
+            margin-bottom: 50px;
+        }
+        
+        .card {
+            background: white;
+            padding: 30px;
+            border-radius: 15px;
+            box-shadow: 0 8px 30px rgba(0, 0, 0, 0.08);
+            border-top: 5px solid #f093fb;
+            transition: all 0.3s ease;
+        }
+        
+        .card:hover {
+            transform: translateY(-8px);
+            box-shadow: 0 12px 40px rgba(245, 87, 108, 0.2);
+        }
+        
+        .card h3 { color: #f5576c; margin-bottom: 15px; font-size: 20px; }
+        .card-meta { color: #f093fb; font-size: 13px; font-weight: 600; margin-bottom: 10px; }
+        .card p { color: #555; font-size: 14px; line-height: 1.7; }
+        .card-link { color: #f5576c; text-decoration: none; font-weight: 600; margin-top: 10px; display: inline-block; }
+        .card-link:hover { text-decoration: underline; }
+        
+        /* Footer */
+        footer {
+            background: linear-gradient(135deg, #f093fb 0%, #f5576c 100%);
+            color: white;
+            padding: 40px 20px;
+            text-align: center;
+            margin-top: 60px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>{FULL_NAME}</h1>
+        <p>{JOB_TITLE}</p>
+    </header>
+    
+    <div class="container">
+        <!-- About -->
+        <div class="about">
+            <h2>✨ About Me</h2>
+            <p>{SUMMARY}</p>
+        </div>
+        
+        <!-- Skills -->
+        <h2 class="section-title">💡 Skills</h2>
+        <div class="skills-container">
+            {SKILLS_CIRCLES}
+        </div>
+        
+        <!-- Experience & Education Cards -->
+        <h2 class="section-title">🎯 Experience & Education</h2>
+        <div class="cards-grid">
+            {EXPERIENCE_CARDS}
+            {EDUCATION_CARDS}
+        </div>
+        
+        <!-- Projects -->
+        <h2 class="section-title">🚀 Featured Projects</h2>
+        <div class="cards-grid">
+            {PROJECTS_CARDS}
+        </div>
+    </div>
+    
+    <footer>
+        {CONTACT_LINKS}
+    </footer>
+</body>
+</html>

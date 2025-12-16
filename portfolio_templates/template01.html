@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{name}} - Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen', 'Ubuntu', sans-serif; background: #fff; color: #333; }
+        
+        .container { max-width: 1000px; margin: 0 auto; padding: 60px 20px; }
+        
+        header { text-align: center; margin-bottom: 80px; }
+        header h1 { font-size: 48px; font-weight: 700; margin-bottom: 8px; background: linear-gradient(135deg, #667eea, #764ba2); -webkit-background-clip: text; -webkit-text-fill-color: transparent; }
+        header p { font-size: 24px; color: #667eea; font-weight: 300; margin-bottom: 20px; }
+        .subtitle { font-size: 16px; color: #666; margin-bottom: 30px; }
+        
+        .social-links { display: flex; justify-content: center; gap: 20px; }
+        .social-links a { width: 40px; height: 40px; border-radius: 50%; background: linear-gradient(135deg, #667eea, #764ba2); color: white; display: flex; align-items: center; justify-content: center; text-decoration: none; transition: transform 0.3s; }
+        .social-links a:hover { transform: translateY(-4px); }
+        
+        section { margin-bottom: 60px; }
+        section h2 { font-size: 28px; font-weight: 700; margin-bottom: 30px; color: #1f2937; position: relative; padding-bottom: 15px; }
+        section h2:after { content: ''; position: absolute; bottom: 0; left: 0; width: 60px; height: 3px; background: linear-gradient(135deg, #667eea, #764ba2); }
+        
+        .skill-badges { display: flex; flex-wrap: wrap; gap: 12px; }
+        .skill-badge { background: #f3f4f6; color: #667eea; padding: 8px 16px; border-radius: 20px; font-size: 14px; font-weight: 600; }
+        
+        .exp-item { margin-bottom: 30px; padding-bottom: 30px; border-bottom: 1px solid #e5e7eb; }
+        .exp-item:last-child { border-bottom: none; }
+        .exp-header { display: flex; justify-content: space-between; margin-bottom: 8px; }
+        .exp-title { font-size: 18px; font-weight: 700; color: #1f2937; }
+        .exp-company { color: #667eea; font-weight: 600; }
+        .exp-date { color: #999; font-size: 14px; }
+        .exp-desc { color: #555; line-height: 1.6; margin-top: 8px; }
+        
+        footer { text-align: center; padding-top: 40px; border-top: 2px solid #e5e7eb; color: #999; font-size: 14px; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>✦ {{name}}</h1>
+            <p>{{title}}</p>
+            <p class="subtitle">{{summary}}</p>
+            <div class="social-links">
+                {{#email}}<a href="mailto:{{email}}" title="Email">📧</a>{{/email}}
+                {{#github}}<a href="{{github}}" target="_blank" title="GitHub">💻</a>{{/github}}
+                {{#linkedin}}<a href="{{linkedin}}" target="_blank" title="LinkedIn">💼</a>{{/linkedin}}
+                {{#phone}}<a href="tel:{{phone}}" title="Phone">📞</a>{{/phone}}
+            </div>
+        </header>
+
+        {{#skills}}
+        <section>
+            <h2>⚡ Skills</h2>
+            <div class="skill-badges">
+                {{#skillsList}}<div class="skill-badge">{{.}}</div>{{/skillsList}}
+            </div>
+        </section>
+        {{/skills}}
+
+        {{#experience}}
+        <section>
+            <h2>💼 Experience</h2>
+            {{#expList}}
+            <div class="exp-item">
+                <div class="exp-header">
+                    <div>
+                        <div class="exp-title">{{title}}</div>
+                        <div class="exp-company">{{company}}</div>
+                    </div>
+                    <div class="exp-date">{{duration}}</div>
+                </div>
+                <div class="exp-desc">{{description}}</div>
+            </div>
+            {{/expList}}
+        </section>
+        {{/experience}}
+
+        {{#education}}
+        <section>
+            <h2>🎓 Education</h2>
+            {{#eduList}}
+            <div class="exp-item">
+                <div class="exp-title">{{degree}}</div>
+                <div class="exp-company">{{school}}</div>
+                <div class="exp-date">{{year}}</div>
+            </div>
+            {{/eduList}}
+        </section>
+        {{/education}}
+
+        <footer>
+            <p>© 2024 {{name}}. All rights reserved.</p>
+        </footer>
+    </div>
+</body>
+</html>

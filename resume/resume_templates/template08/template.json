@@ -1,0 +1,14 @@
+{
+  "name": "Portfolio + Resume Combo",
+  "description": "Combined resume and portfolio layout with project highlights.",
+  "sections": {
+    "name": "AVERY DAVIS",
+    "title": "Software Engineer & Product Builder",
+    "summary": "Full-stack engineer and product-minded developer with experience shipping user-facing features and backend systems.",
+    "experience": "2022–Present — Senior Developer — Tesla AI Team\nDelivered infrastructure and product features used by internal stakeholders.\n\n2019–2022 — Full Stack Developer — Nimbus Labs\nContributed across frontend and backend to deliver analytics tools.",
+    "education": "B.Tech — Computer Engineering — 2020",
+    "skills": "React • Node.js • PHP • SQL • Cloud",
+    "contact": "+91 98765 43210 | avery.davis@email.com",
+    "links": ["https://github.com/averydavis","https://avery.dev"]
+  }
+}

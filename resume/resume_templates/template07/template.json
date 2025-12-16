@@ -1,0 +1,14 @@
+{
+  "name": "Rounded Card Resume",
+  "description": "Card-based sections with rounded borders and soft shadows.",
+  "sections": {
+    "name": "AVERY DAVIS",
+    "title": "Software Engineer",
+    "summary": "Product-focused engineer experienced in building scalable services and elegant UIs.",
+    "experience": "2022–Present — Senior Developer — Tesla AI Team\nLed multiple projects improving reliability and developer experience.\n\n2019–2022 — Full Stack Developer — Nimbus Labs\nDesigned and shipped core platform features.",
+    "education": "B.Tech — Computer Engineering — 2020",
+    "skills": "React • PHP • Python • SQL • Kubernetes",
+    "contact": "+91 98765 43210 | avery.davis@email.com",
+    "links": ["https://github.com/averydavis"]
+  }
+}

@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{name}} - Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: #0a0e27; color: #fff; }
+        
+        .container { max-width: 1000px; margin: 0 auto; padding: 80px 20px; }
+        
+        header { margin-bottom: 60px; }
+        header h1 { font-size: 56px; font-weight: 800; background: linear-gradient(135deg, #ec4899, #f97316, #ec4899); -webkit-background-clip: text; -webkit-text-fill-color: transparent; margin-bottom: 12px; }
+        header p { font-size: 24px; color: #ec4899; margin-bottom: 20px; }
+        .subtitle { color: #a78bfa; }
+        
+        .social { display: flex; gap: 20px; margin-top: 20px; }
+        .social a { color: #ec4899; text-decoration: none; transition: color 0.3s; }
+        .social a:hover { color: #f97316; }
+        
+        section { margin-bottom: 60px; padding: 30px; background: linear-gradient(135deg, rgba(236, 72, 153, 0.1), rgba(249, 115, 22, 0.05)); border: 1px solid rgba(236, 72, 153, 0.2); border-radius: 16px; }
+        section h2 { font-size: 28px; font-weight: 700; color: #ec4899; margin-bottom: 24px; display: flex; align-items: center; gap: 12px; }
+        
+        .skill-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(150px, 1fr)); gap: 12px; }
+        .skill { background: linear-gradient(135deg, #ec4899, #f97316); padding: 12px 16px; border-radius: 8px; text-align: center; font-weight: 600; }
+        
+        .exp-item { margin-bottom: 24px; padding-bottom: 24px; border-bottom: 1px solid rgba(249, 115, 22, 0.2); }
+        .exp-item:last-child { border-bottom: none; }
+        .exp-header { display: flex; justify-content: space-between; margin-bottom: 8px; }
+        .exp-title { font-size: 18px; font-weight: 700; }
+        .exp-company { color: #f97316; }
+        .exp-date { color: #a78bfa; font-size: 14px; }
+        .exp-desc { color: #cbd5e1; line-height: 1.6; margin-top: 8px; }
+        
+        footer { text-align: center; padding-top: 40px; border-top: 1px solid rgba(236, 72, 153, 0.2); color: #6b7280; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>{{name}}</h1>
+            <p>{{title}}</p>
+            <p class="subtitle">{{summary}}</p>
+            <div class="social">
+                {{#github}}<a href="{{github}}" target="_blank">🚀 GitHub</a>{{/github}}
+                {{#linkedin}}<a href="{{linkedin}}" target="_blank">💼 LinkedIn</a>{{/linkedin}}
+                {{#email}}<a href="mailto:{{email}}">📧 {{email}}</a>{{/email}}
+            </div>
+        </header>
+
+        {{#skills}}<section>
+            <h2>⚡ Skills</h2>
+            <div class="skill-grid">
+                {{#skillsList}}<div class="skill">{{.}}</div>{{/skillsList}}
+            </div>
+        </section>{{/skills}}
+
+        {{#experience}}<section>
+            <h2>💼 Experience</h2>
+            {{#expList}}
+            <div class="exp-item">
+                <div class="exp-header">
+                    <div>
+                        <div class="exp-title">{{title}}</div>
+                        <div class="exp-company">{{company}}</div>
+                    </div>
+                    <div class="exp-date">{{duration}}</div>
+                </div>
+                <div class="exp-desc">{{description}}</div>
+            </div>
+            {{/expList}}
+        </section>{{/experience}}
+
+        {{#education}}<section>
+            <h2>🎓 Education</h2>
+            {{#eduList}}
+            <div class="exp-item">
+                <div class="exp-title">{{degree}}</div>
+                <div class="exp-company">{{school}}</div>
+                <div class="exp-date">{{year}}</div>
+            </div>
+            {{/eduList}}
+        </section>{{/education}}
+
+        <footer>© 2024 {{name}}. Built with creativity.</footer>
+    </div>
+</body>
+</html>

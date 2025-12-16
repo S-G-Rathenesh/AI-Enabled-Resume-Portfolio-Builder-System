@@ -1,0 +1,14 @@
+{
+  "name": "Sidebar Photo Resume",
+  "description": "Profile photo and sidebar layout ideal for designers and consultants.",
+  "sections": {
+    "name": "AVERY DAVIS",
+    "title": "Software Engineer",
+    "summary": "Engineer experienced in product-facing features and internal tools. Comfortable across frontend and backend stacks.",
+    "experience": "2022–Present — Senior Developer — Tesla AI Team\nWorked on cross-functional projects improving reliability and telemetry.\n\n2019–2022 — Full Stack Developer — Nimbus Labs\nImplemented features that improved customer retention.",
+    "education": "B.Tech — Computer Engineering — 2020",
+    "skills": "React • Python • PHP • Docker • AWS",
+    "contact": "+91 98765 43210 | avery.davis@email.com",
+    "links": ["https://github.com/averydavis"]
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Professional Minimal",
+  "description": "Clean, modern resume template designed for quick editing and export.",
+  "sections": {
+    "name": "AVERY DAVIS",
+    "title": "Software Engineer",
+    "summary": "Dedicated developer with 3+ years building web applications, APIs, and developer tools. Strong focus on maintainable code and product impact.",
+    "experience": "2022–Present — Senior Developer — Tesla AI Team\nBuilt predictive automation tools increasing efficiency by 38% and reduced processing latency by 20%.\n\n2019–2022 — Full Stack Developer — Nimbus Labs\nDelivered APIs and frontend features for an analytics platform used by enterprise customers.",
+    "education": "B.Tech — Computer Engineering — 2020 — Anna University",
+    "skills": "React • JavaScript • PHP • Python • SQL • AWS",
+    "contact": "+91 98765 43210 | avery.davis@email.com | Chennai, India",
+    "links": ["https://github.com/averydavis","https://avery.dev"]
+  }
+}

@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{{name}} - Portfolio</title>
+    <style>
+        * { margin: 0; padding: 0; box-sizing: border-box; }
+        body { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: #fff; }
+        
+        .container { max-width: 1000px; margin: 0 auto; padding: 40px 0; }
+        
+        .sidebar { float: left; width: 30%; background: rgba(0,0,0,0.2); padding: 40px 20px; min-height: 100vh; }
+        .content { float: right; width: 70%; padding: 40px; }
+        
+        header h1 { font-size: 32px; font-weight: 700; margin-bottom: 8px; }
+        header p { font-size: 18px; margin-bottom: 24px; }
+        
+        .contact { margin-bottom: 30px; }
+        .contact h3 { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; opacity: 0.8; }
+        .contact p { font-size: 14px; margin-bottom: 6px; }
+        .contact a { color: #fff; text-decoration: none; }
+        
+        .skills { margin-bottom: 30px; }
+        .skills h3 { font-size: 14px; font-weight: 700; text-transform: uppercase; letter-spacing: 1px; margin-bottom: 12px; }
+        .skill-tag { background: rgba(255,255,255,0.2); display: inline-block; padding: 6px 12px; border-radius: 6px; font-size: 13px; margin-bottom: 8px; margin-right: 8px; }
+        
+        .content h2 { font-size: 24px; font-weight: 700; margin-bottom: 20px; margin-top: 40px; }
+        .content h2:first-child { margin-top: 0; }
+        
+        .exp-item { margin-bottom: 24px; }
+        .exp-title { font-size: 18px; font-weight: 700; }
+        .exp-company { font-size: 16px; opacity: 0.9; }
+        .exp-date { font-size: 13px; opacity: 0.7; margin-bottom: 8px; }
+        .exp-desc { font-size: 14px; line-height: 1.6; opacity: 0.95; }
+        
+        .clearfix::after { content: ""; display: table; clear: both; }
+    </style>
+</head>
+<body>
+    <div class="container clearfix">
+        <div class="sidebar">
+            <header>
+                <h1>{{name}}</h1>
+                <p>{{title}}</p>
+            </header>
+            
+            {{#email}}<div class="contact">
+                <h3>Email</h3>
+                <p><a href="mailto:{{email}}">{{email}}</a></p>
+            </div>{{/email}}
+            
+            {{#phone}}<div class="contact">
+                <h3>Phone</h3>
+                <p>{{phone}}</p>
+            </div>{{/phone}}
+            
+            {{#skills}}<div class="skills">
+                <h3>Skills</h3>
+                {{#skillsList}}<span class="skill-tag">{{.}}</span>{{/skillsList}}
+            </div>{{/skills}}
+            
+            {{#github}}<div class="contact">
+                <p><a href="{{github}}" target="_blank">→ GitHub</a></p>
+            </div>{{/github}}
+            
+            {{#linkedin}}<div class="contact">
+                <p><a href="{{linkedin}}" target="_blank">→ LinkedIn</a></p>
+            </div>{{/linkedin}}
+        </div>
+        
+        <div class="content">
+            {{#summary}}<section>
+                <h2>About</h2>
+                <p>{{summary}}</p>
+            </section>{{/summary}}
+            
+            {{#experience}}<section>
+                <h2>Experience</h2>
+                {{#expList}}
+                <div class="exp-item">
+                    <div class="exp-title">{{title}}</div>
+                    <div class="exp-company">{{company}}</div>
+                    <div class="exp-date">{{duration}}</div>
+                    <div class="exp-desc">{{description}}</div>
+                </div>
+                {{/expList}}
+            </section>{{/experience}}
+            
+            {{#education}}<section>
+                <h2>Education</h2>
+                {{#eduList}}
+                <div class="exp-item">
+                    <div class="exp-title">{{degree}}</div>
+                    <div class="exp-company">{{school}}</div>
+                    <div class="exp-date">{{year}}</div>
+                </div>
+                {{/eduList}}
+            </section>{{/education}}
+        </div>
+    </div>
+</body>
+</html>

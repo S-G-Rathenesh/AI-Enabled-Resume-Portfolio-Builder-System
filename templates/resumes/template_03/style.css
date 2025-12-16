@@ -1,0 +1,4 @@
+body{font-family:Arial;padding:24px;background:#f8fafc}
+.resume{max-width:900px;margin:0 auto;display:flex;gap:20px}
+.left{width:260px;background:#fff;padding:16px;border:1px solid #eee}
+.right{flex:1;background:#fff;padding:16px;border:1px solid #eee}
