@@ -18,9 +18,9 @@ function callGemini($prompt, $model = 'llama-3.1-8b-instant', $temperature = 0.3
         }
     }
     
-    // Fallback to hardcoded key (TEMPORARY - should be removed and use config/env)
+    // Fallback: API key must be configured via environment or config file
     if (!$apiKey) {
-        $apiKey = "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";
+        $apiKey = null;
     }
     
     if (!$apiKey || $apiKey === 'YOUR_GROQ_API_KEY_HERE') {

@@ -1,7 +1,12 @@
 <?php
 
 // GROQ API CONFIG
-$api_key = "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";
+$api_key = getenv('GROQ_API_KEY') ?: ($_ENV['GROQ_API_KEY'] ?? null);
+if (!$api_key) {
+    // Try loading from config
+    $config = @include __DIR__ . '/../config/groq.php';
+    $api_key = $config['api_key'] ?? null;
+}
 $groq_url = "https://api.groq.com/openai/v1/chat/completions";
 
 function callGeminiAI($promptText) {

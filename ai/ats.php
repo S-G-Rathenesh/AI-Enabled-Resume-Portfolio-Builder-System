@@ -1,7 +1,12 @@
 <?php
 header('Content-Type: application/json');
 
-$api_key = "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";  // GROQ API KEY
+$api_key = getenv('GROQ_API_KEY') ?: ($_ENV['GROQ_API_KEY'] ?? null);
+if (!$api_key) {
+    // Try loading from config
+    $config = @include __DIR__ . '/../config/groq.php';
+    $api_key = $config['api_key'] ?? null;
+}
 
 $data = json_decode(file_get_contents("php://input"), true);
 $userText = $data["text"] ?? "";

@@ -33,7 +33,11 @@ $prompt = $prompts[$mode] ?? $prompts['improve'];
 
 // Call Groq API with system message to enforce concise output
 try {
-    $apiKey = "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";
+    $apiKey = getenv('GROQ_API_KEY') ?: ($_ENV['GROQ_API_KEY'] ?? null);
+    if (!$apiKey) {
+        $config = @include __DIR__ . '/../config/groq.php';
+        $apiKey = $config['api_key'] ?? null;
+    }
     $url = "https://api.groq.com/openai/v1/chat/completions";
     
     $payload = json_encode([

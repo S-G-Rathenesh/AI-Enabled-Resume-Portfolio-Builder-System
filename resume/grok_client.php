@@ -4,11 +4,14 @@
 function grok_extract_structured_resume($text)
 {
     if (trim($text) === '') return false;
-    $config = include __DIR__ . '/../config/openai.php';
-    $apiKey = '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';
+    $config = @include __DIR__ . '/../config/openai.php';
+    $apiKey = getenv('GROQ_API_KEY') ?: ($_ENV['GROQ_API_KEY'] ?? null);
+    if (!$apiKey && isset($config['api_key'])) {
+        $apiKey = $config['api_key'];
+    }
     if (empty($apiKey)) return false;
 
-    $config = include __DIR__ . '/../config/openai.php';
+    $config = @include __DIR__ . '/../config/openai.php';
     $apiUrl = $config['api_url'] ?? 'https://api.groq.com/openai/v1/chat/completions';
     $model = $config['model'] ?? 'llama-3.1-70b-versatile';
     $system = 'Extract resume fields and return ONLY JSON with: name, title, summary, skills (array), education (array), experience (array), projects (array), contact.';
@@ -98,8 +101,11 @@ function grok_extract_structured_resume($text)
 // Returns cleaned associative array on success, false on failure, or ['error'=>...] on API error
 function grok_clean_resume_fields(array $fields)
 {
-    $config = include __DIR__ . '/../config/openai.php';
-    $apiKey = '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';
+    $config = @include __DIR__ . '/../config/openai.php';
+    $apiKey = getenv('GROQ_API_KEY') ?: ($_ENV['GROQ_API_KEY'] ?? null);
+    if (!$apiKey && isset($config['api_key'])) {
+        $apiKey = $config['api_key'];
+    }
     if (empty($apiKey)) return false;
     $apiUrl = 'https://api.groq.com/openai/v1/chat/completions';
     $model = 'llama-3.1-70b-versatile';
