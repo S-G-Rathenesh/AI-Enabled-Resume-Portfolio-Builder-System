@@ -239,7 +239,7 @@ This project is licensed under the MIT License - see the LICENSE file for detail
 
 **Rathenesh S G**
 - Email: ratheneshsg@gmail.com
-- GitHub: [@yourusername](https://github.com/yourusername)
+- GitHub: [@S-G-Rathenesh](https://github.com/S-G-Rathenesh)
 
 ## 🙏 Acknowledgments
 
